@@ -1,0 +1,122 @@
+#div1{
+   background-color: rgb(124, 15, 15);
+   color: white;
+   
+}
+#one{
+        color: rgb(235, 255, 250);
+        text-shadow: 5px 5px 5px grey;
+   }
+#table{
+   border-collapse: collapse;
+   border-color: black;
+   text-align: center;
+   height: 35px;
+   
+}
+#a{
+   width: 500px;
+   background-color: rgb(124, 15, 15);
+   color: white;
+}
+#b{
+   width: 300px;
+   background-color: rgb(124, 15, 15);
+   color: white;
+}
+.q{
+   width: 300px;
+   height: 125px;
+ 
+}
+.fieldset2{
+   width: 300px;
+   height: 370px;
+ 
+}
+
+a{
+   text-decoration: none;
+}
+#divimage1
+{
+   display: inline;
+}
+.form{
+   height: 100px;
+   width: 100px;
+
+}
+.image:hover
+{
+   border: 5px;
+   box-shadow: 5px 5px 5px;
+}
+
+#divimage1:hover{
+   border: 5px;
+   transform: scale(1.1);
+   transition:0.1s;
+   display: inline-block;
+   border-radius: 10px;
+   
+}
+#divimage2:hover{
+   border: 5px;
+   transform: scale(1.1);
+   transition:0.1s;
+   display: inline-block;   
+   border-radius: 10px;
+   
+}
+#divimage3:hover{
+   border: 5px;
+   transform: scale(1.1);
+   transition:0.1s;
+   display: inline;
+   border-radius: 10px;
+}
+#divimage4:hover{
+   border: 5px;
+   display: inline;
+   border-radius: 10px;
+   transform: scale(1.1);
+   transition:0.1s;
+   
+}
+#divimage5:hover{
+   border: 5px;
+   transform: scale(1.1);
+   transition:0.1s;
+   display: inline;
+   border-radius: 10px;
+}
+.b{
+   text-align: center;
+   color: white;
+   background-color: brown;
+   
+}
+#div3{
+   background-color: rgb(252, 204, 241);
+}
+article{
+   background-color: black;
+   color: white;
+   height: 50px;
+   padding-top: 43px;
+}
+p{
+   text-shadow: 6px 6px 6px;
+}
+fieldset{
+   width: 170px;
+   height: 250px;
+   display: inline;
+   border-radius: 10px;
+   transform: scale(1.1);
+   transition:0.1s;
+   margin-right: 20px;
+}
+
+

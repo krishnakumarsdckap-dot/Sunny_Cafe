@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sunny cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <center>
+        <header>
+            <div id="div1">
+                <h1>Sunny Cafe ☕</h1>
+                <nav>
+                    <a href="#div1" style="display: inline;margin-right: 10px;color: white;">Menu</a>
+                    <a href="#div2" style="display: inline;margin-right: 10px;color: white;">Prices</a>
+                    <a href="#div3" style="display: inline;margin-right: 10px;color: white;">Order</a>
+                    <a href="#div4" style="display: inline;margin-right: 10px;color: white;">Video</a>
+                </nav>
+        </header>
+        </div>
+        <h2 id="one">Welcome To the Coziest Cafe in town!</h2>
+        <p>Freshly brewed coffee & Homemade desserts made with</p><br><br>
+        <section id="fieldset">
+            <fieldset><img src="1.jpg" id="divimage1"
+                    style="height: 200px; width: 150px;display: inline;border-radius: 10px;">
+                <p>Cappacino<br>$4</p>
+            </fieldset>
+            <fieldset><img src="2.jpg" id="divimage2"
+                    style="height: 200px; width: 150px;display: inline;border-radius: 10px;">
+                <p>Latte<br>$4.5</p>
+            </fieldset>
+            <fieldset><img src="3.jpg" id="divimage3"
+                    style="height: 200px; width: 150px;display: inline;border-radius: 10px;">
+                <p>Chocolate Cake<br>$5 perslice</p>
+            </fieldset>
+            <fieldset><img src="4.jpg" id="divimage4"
+                    style="height: 200px; width: 150px;display: inline;border-radius: 10px;">
+                <p>Herbal Tea<br>$3.5</p>
+            </fieldset>
+            <fieldset><img src="5.jpg" id="divimage5"
+                    style="height: 200px; width: 150px;display: inline;border-radius: 10px;">
+                <p>Club Sandwich<br>$6</p>
+            </fieldset>
+        </section>
+
+
+        <!------------------- Price List------------------->
+        <div id="div2">
+            <h3>Price List</h3>
+            <table id="table" border="1">
+                <tr style="height: 35px;">
+                    <th id="a">Item</th>
+                    <th id="b">Price</th>
+                </tr>
+                <tr style="height: 35px;">
+                    <td>Cappuccino</td>
+                    <td>$4</td>
+                </tr>
+                <tr style="height: 35px;">
+                    <td>Latte</td>
+                    <td>$4.5</td>
+                </tr>
+                <tr style="height: 35px;">
+                    <td>Chocolate Cake</td>
+                    <td>$5</td>
+                </tr>
+                <tr style="height: 35px;">
+                    <td>Herbal Tea</td>
+                    <td>$3.5</td>
+                </tr>
+                <tr style="height: 35px;">
+                    <td>Club Sandwich</td>
+                    <td>$6</td>
+                </tr>
+
+
+            </table>
+        </div>
+        <div id="div3">
+
+            <!-- ---------Place Your Order----------- -->
+            <h3>Place Your Order</h3>
+            <form>
+                <fieldset class="q" style="width: 300px;display: block;">
+                    <legend>Personal Info</legend><br>
+                    <label for="name" style="padding-right:50px;margin-left: -190px;">Name:</label><br><input
+                        type="text" ; style="margin-left: -90px;"><br><br>
+                    <lable for="email" style="padding-right:50px;margin-left: -190px;">Email:</lable><br><input
+                        type="text" ; style="margin-left: -90px ;"><br><br>
+
+                </fieldset><br><br>
+                <fieldset class="fieldset2" style="display: block;">
+                    <legend>Order Details</legend><br><br>
+                    <label for="drink" style="padding-right:15px;margin-left: -190px;">Choose drink:</label><br>
+                    <input type="radio" name="Tea" value="Tea" id="Tea">
+                    <label for="Tea">Tea</label>
+                    <input type="radio" name="Tea" value="Coffee" id="Coffee">
+                    <label for="Tea">Coffee</label><br><br>
+
+                    <label for="Add-ons" style="padding-right:15px;margin-left: -200px;">Add-Ones:</label><br>
+                    <input type="checkbox" name="sugar" value="sugar">
+                    <label for="sugar">sugar</label>
+                    <input type="checkbox" name="Cream" value="Cream">
+                    <label for="Cream">Cream</label><br><br>
+
+                    <label for="Pick up time" style="padding-right:15px;margin-left: -190px;">Pick up time :
+                    </label><br><br>
+                    <input type="time" name="time" value="time"><br><br>
+
+                    <label for="Delivery option" style="padding-right:15px;margin-left: -170px;">Delivery option
+                        :</label><br>
+                    <select>
+                        <option>Pick up
+                        </option>
+                        <option>Cash On Delhivery</option>
+                        <option>Home Delhivery</option>
+                    </select><br><br>
+
+                    <lable for="notes" style="padding-right:15px;margin-left: -220px;">Notes:</lable><br>
+                    <input type="text"><br>
+                </fieldset><br>
+
+
+                <button class="b">
+                    Submit Order
+                </button>
+    </center>
+    </form>
+    </div>
+    <center>
+        <!--------How Our Coffee is Made--------->
+        <h2>How Our Coffee Is Made</h2>
+
+
+        <iframe id="div4" width="560" height="315" src="https://www.youtube.com/embed/0E3BUU88Geo?si=yif1QreHiEvg9wzX"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+        <br>
+
+
+    </center>
+
+
+    <fotter>
+        <center>
+            <article> &copy;Made By Krishnakumar </article>
+        </center>
+
+    </fotter>
+
+
+</body>
+
+</html>
